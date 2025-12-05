@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+.active-link {
+  @apply text-green-500;
+  position: relative;
+}
